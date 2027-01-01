@@ -63,7 +63,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 <section id="intro">
   <h2>はじめに</h2>
   <p>血圧ノートは、毎日の家庭血圧を記録して、グラフで推移を見て、自分に合った生活改善のヒントを受け取れる無料のWebアプリです。インストールもログインも要りません。</p>
-  <figure><img src="img/01_top.jpg" alt="起動したところ" loading="lazy"><figcaption>起動したところ：最新の記録と直近7日の平均が表示されます</figcaption></figure>
+  <figure><img src="img/01_top.jpg" alt="起動したところ" loading="lazy"><figcaption>起動したところ：最新の記録、直近7日の朝・夜の平均、連続記録が表示されます</figcaption></figure>
   <p>画面下のタブで4つの画面を切り替えます。</p>
   <table>
     <tr><th>タブ</th><th>できること</th></tr>
@@ -105,7 +105,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 <section id="rec">
   <h2>記録タブ：血圧を入力する</h2>
   <p>上・下の血圧を入れて「記録する」を押すだけです。ほかの項目は任意です。</p>
-  <figure><img src="img/02_form.jpg" alt="記録画面" loading="lazy"><figcaption>朝夜を選び、数値と今日の状況を入れて「記録する」</figcaption></figure>
+  <figure><img src="img/02_form.jpg" alt="記録画面" loading="lazy"><figcaption>朝夜を選び、数値と今日の状況を入れて「記録する」。血圧計のマークはボタンで記録</figcaption></figure>
   <ol>
     <li><b>朝・夜・その他</b>：時刻から自動で選ばれます（4〜11時は朝、18時〜翌4時は夜）。違うときだけタップして直します。</li>
     <li><b>最高（上）・最低（下）</b>を入力（必須）。<b>脈拍</b>は任意です。</li>
@@ -121,8 +121,8 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 
 <section id="chart">
   <h2>グラフタブ：推移を見る</h2>
-  <p>青い線が上の血圧、オレンジの線が下の血圧です。点線は目標値（初期値 125/75）で、線が点線より下にあれば目標達成です。</p>
-  <figure><img src="img/03_chart.jpg" alt="グラフ画面" loading="lazy"><figcaption>タップした日の値と判定が吹き出しで出ます</figcaption></figure>
+  <p>青い線が上の血圧、オレンジの線が下の血圧です。点線は目標値（初期値 125/75）で、線が点線より下にあれば目標達成です。血圧計に不整脈マークが出た日には 💓 が付きます。</p>
+  <figure><img src="img/03_chart.jpg" alt="グラフ画面" loading="lazy"><figcaption>タップした日の値と判定が吹き出しで出ます（不整脈マーク・高血圧表示の回数も）</figcaption></figure>
   <ul>
     <li><b>期間の切り替え</b>：7日・30日・90日・1年</li>
     <li><b>朝・夜の切り替え</b>：すべて・朝だけ・夜だけ</li>
@@ -157,6 +157,8 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
     <tr><td>ばらつき</td><td>日による差が大きい</td></tr>
     <tr><td>朝夜の記録不足</td><td>朝と夜がそろった日が半分未満</td></tr>
     <tr><td>脈拍・低い値</td><td>脈拍の平均が100以上／上が90未満の回がある</td></tr>
+    <tr><td>血圧計の高血圧表示</td><td>「⚠️ 高血圧の表示が出た」を記録した回がある</td></tr>
+    <tr><td>不整脈マーク</td><td>「💓 不整脈マークが出た」を記録した回がある（診断ではありません）</td></tr>
   </table>
   <h3>状況ごとの差</h3>
   <p>「今日の状況」を付けた日と付けなかった日で、上の血圧の平均を比べます。それぞれ2回以上あると表示されます。</p>
@@ -170,6 +172,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 <section id="weekly">
   <h2>週のふりかえり</h2>
   <p>週が変わって最初にアプリを開くと、記録タブの一番上に「先週のふりかえり」が1回だけ表示されます。</p>
+  <figure><img src="img/10_weekly.jpg" alt="週のふりかえり" loading="lazy"><figcaption>先週の記録状況・平均・前週との差・気づき・今週のひとこと目標</figcaption></figure>
   <ul>
     <li>月〜日の朝・夜の記録状況、朝夜の平均と目標達成率（前の週との差つき）</li>
     <li>先週の気づき（最大3つ）と、データから選んだ「今週のひとこと目標」</li>
@@ -180,7 +183,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 <section id="log">
   <h2>履歴タブ：記録の管理</h2>
   <p>記録は新しい順に、日付ごとに並びます（画面には最新300件まで）。</p>
-  <figure><img src="img/06_log.jpg" alt="履歴画面" loading="lazy"><figcaption>✎で編集、🗑で削除</figcaption></figure>
+  <figure><img src="img/06_log.jpg" alt="履歴画面" loading="lazy"><figcaption>行か「✎ 修正」で修正、🗑で削除。マークの印も表示されます</figcaption></figure>
   <ul>
     <li><b>修正</b>：記録の行か「✎ 修正」を押すと記録タブに戻ります。数値・日時・状況・メモを直して「変更を保存」。修正中の画面からその記録を削除することもできます</li>
     <li><b>削除</b>：「🗑」を押し、確認画面で「削除する」。元には戻せません</li>
@@ -208,7 +211,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
     <li>ドライブに「血圧ノート（vitalog）」というスプレッドシートが自動で作られ、今までの記録が書き込まれる</li>
   </ol>
   <figure><img src="img/08_google_off.jpg" alt="連携前" loading="lazy"><figcaption>連携前：「Googleでログインして連携」を押す</figcaption></figure>
-  <figure><img src="img/09_google_on.jpg" alt="連携中" loading="lazy"><figcaption>連携中：同期・スプレッドシートを開く・解除ができる</figcaption></figure>
+  <figure><img src="img/09_google_on.jpg" alt="連携中" loading="lazy"><figcaption>連携中：「今すぐ同期」「シートを開く」「連携を解除」</figcaption></figure>
   <h3>同期のしくみ</h3>
   <ul>
     <li>記録・編集・削除をすると、自動でスプレッドシートにも反映されます（右上に「☁ 同期済み」と表示）</li>
@@ -227,6 +230,7 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
 <section id="design">
   <h2>画面デザインを変える</h2>
   <p>画面右上の<b>⚙（設定）</b>の「画面デザイン」で、見た目を好みに変えられます。設定はこの端末に保存されます。</p>
+  <figure><img src="img/11_design.jpg" alt="画面デザイン" loading="lazy"><figcaption>テーマ・アクセントカラー・文字の大きさを選べます</figcaption></figure>
   <ul>
     <li><b>テーマ</b>：自動（スマホのライト／ダークモードに合わせる）・白基調・黒基調</li>
     <li><b>アクセントカラー</b>：ボタンや選択中のタブの色。青・緑・オレンジ・ピンク</li>
@@ -245,6 +249,8 @@ figcaption{text-align:center;font-size:12px;color:var(--ink2);margin-top:6px}
     <tr><td>「Googleへのログインがキャンセルされました」と出る</td><td>ログイン画面を閉じると表示されます。もう一度「今すぐ同期」を押してください。画面が開かないときは、ポップアップのブロックを解除してください</td></tr>
     <tr><td>スプレッドシートを消してしまった</td><td>「今すぐ同期」を押すと、新しいスプレッドシートが作られて端末の記録が書き込まれます</td></tr>
     <tr><td>「記録を保存できません」と出る</td><td>プライベートモード（シークレットモード）をオフにして、通常のSafariやChromeで開いてください</td></tr>
+    <tr><td>メモに「高血圧表示」と書いていた</td><td>履歴タブに出る案内の「変換する」で、まとめて「⚠️ 高血圧表示」の印に置き換えられます（「高血圧の薬」などのメモは対象外）</td></tr>
+    <tr><td>スプレッドシートの列が増えた</td><td>M列「不整脈」・N列「高血圧表示」が加わりました。J〜L列はアプリ用の管理列なので、消したり並べ替えたりしないでください</td></tr>
     <tr><td>分析が表示されない</td><td>選んだ期間に3回以上の記録が必要です。期間を30日にするか、記録を続けてください</td></tr>
     <tr><td>入力を間違えた</td><td>記録タブの最新の記録にある「✎ 修正」、または履歴タブで記録の行を押して直します。不要なら「🗑」で削除します</td></tr>
     <tr><td>他の人にも使ってほしい</td><td>このアプリのURLを送るだけです。記録はそれぞれの端末に保存され、お互いには見えません</td></tr>
